@@ -1,0 +1,15 @@
+# Visual Studio  
+.vs/  
+*.user  
+*.suo  
+*.cache
+
+# Сборка  
+bin/  
+obj/  
+[Bb]in/  
+[Oo]bj/
+
+# Прочее  
+*.log  
+*.tmp  
